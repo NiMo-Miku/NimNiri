@@ -1,0 +1,10 @@
+schema = 1
+id = "luciole"
+label = "Luciole 文件管理器"
+description = "原生 Wayland 文件管理器"
+packages = ["luciole-git"]
+command = "luciole"
+
+[[mappings]]
+source = "config/luciole"
+target = "~/.config/luciole"

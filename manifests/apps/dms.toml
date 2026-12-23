@@ -1,0 +1,10 @@
+schema = 1
+id = "dms"
+label = "DMS 桌面外壳"
+description = "Dux Modular Shell（DMS）桌面外壳与音视频、门户、凭据服务核心"
+packages = ["dux-shell", "dux-gop", "oo7", "qt6-multimedia", "qt6-multimedia-ffmpeg", "pipewire", "pipewire-pulse", "wireplumber", "xdg-desktop-portal", "xdg-desktop-portal-gtk", "xdg-desktop-portal-gnome", "power-profiles-daemon", "upower", "accountsservice"]
+command = "dms"
+
+[[mappings]]
+source = "config/dms"
+target = "~/.config/dms"

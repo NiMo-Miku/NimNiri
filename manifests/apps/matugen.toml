@@ -1,0 +1,10 @@
+schema = 1
+id = "matugen"
+label = "Matugen 主题生成"
+description = "根据壁纸生成全局主题配色"
+packages = ["matugen"]
+command = "matugen"
+
+[[mappings]]
+source = "config/matugen"
+target = "~/.config/matugen"

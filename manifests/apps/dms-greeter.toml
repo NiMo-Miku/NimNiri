@@ -1,0 +1,7 @@
+schema = 1
+id = "dms-greeter"
+label = "DMS 登录界面"
+description = "DMS 风格的 greetd 登录界面"
+aliases = ["dms-greet", "greeter"]
+packages = ["greetd", "dux-qt-runtime", "dux-greeter-bin", "acl"]
+command = "dms-greeter"

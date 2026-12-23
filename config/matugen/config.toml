@@ -1,0 +1,16 @@
+
+[config]
+
+[templates.starship]
+input_path = '~/.config/matugen/templates/starship-colors.toml'
+output_path = '~/.config/starship.toml'
+
+[templates.luciole]
+input_path = '~/.config/matugen/templates/luciole/colors.toml'
+output_path = '~/.config/luciole/colors.toml'
+
+[templates.gtk-folder]
+input_path = '~/.config/matugen/templates/gtk-folder/recolor.sh'
+output_path = '~/.cache/matugen/recoloricons.sh'
+post_hook = 'bash ~/.cache/matugen/recoloricons.sh &'
+

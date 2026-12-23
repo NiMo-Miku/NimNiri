@@ -1,0 +1,198 @@
+schema = 1
+id = "tools"
+label = "实用工具"
+description = "按类别选择终端、文件、媒体、编辑和系统工具"
+default = true
+packages = ["git", "fish", "kitty", "btop", "yazi"]
+apps = ["fish", "kitty"]
+
+[[items]]
+id = "git"
+label = "Git 版本控制"
+description = "分布式版本控制与仓库操作"
+category = "开发工具"
+packages = ["git"]
+
+[[items]]
+id = "fish"
+label = "Fish Shell"
+description = "交互式 Shell 与项目 Fish 配置"
+category = "终端与 Shell"
+packages = ["fish"]
+apps = ["fish"]
+
+[[items]]
+id = "kitty"
+label = "Kitty 终端"
+description = "GPU 加速终端模拟器与当前配置"
+category = "终端与 Shell"
+packages = ["kitty"]
+apps = ["kitty"]
+
+[[items]]
+id = "btop"
+label = "btop 资源监视器"
+description = "查看 CPU、内存、磁盘和网络资源"
+category = "系统 TUI"
+packages = ["btop"]
+
+[[items]]
+id = "yazi"
+label = "Yazi 文件管理器"
+description = "终端文件管理器，支持预览和批量操作"
+category = "文件管理"
+packages = ["yazi"]
+
+[[items]]
+id = "fastfetch"
+label = "Fastfetch 系统信息"
+description = "终端展示系统、桌面和硬件摘要"
+category = "系统 TUI"
+packages = ["fastfetch"]
+
+[[items]]
+id = "fzf"
+label = "fzf 模糊查找"
+description = "通用交互式模糊筛选器"
+category = "终端与 Shell"
+packages = ["fzf"]
+
+[[items]]
+id = "ripgrep"
+label = "ripgrep 文本检索"
+description = "快速递归搜索代码和文本"
+category = "开发工具"
+packages = ["ripgrep"]
+
+[[items]]
+id = "fd"
+label = "fd 文件检索"
+description = "快速文件查找工具"
+category = "文件管理"
+packages = ["fd"]
+
+[[items]]
+id = "lazygit"
+label = "Lazygit Git TUI"
+description = "Git 仓库的终端交互界面"
+category = "开发工具 TUI"
+packages = ["lazygit"]
+
+[[items]]
+id = "bat"
+label = "bat 文本查看器"
+description = "带语法高亮和分页的文本查看器"
+category = "文本工具"
+packages = ["bat"]
+
+[[items]]
+id = "less"
+label = "Less 文本查看器"
+description = "日志和长文本分页查看器"
+category = "文本工具"
+packages = ["less"]
+
+[[items]]
+id = "neovim"
+label = "Neovim 文本编辑器"
+description = "可扩展的终端文本编辑器"
+category = "文本编辑器"
+packages = ["neovim"]
+
+[[items]]
+id = "helix"
+label = "Helix 文本编辑器"
+description = "带语法高亮和多选编辑的终端编辑器"
+category = "文本编辑器"
+packages = ["helix"]
+
+[[items]]
+id = "mousepad"
+label = "Mousepad 图形编辑器"
+description = "轻量级 GTK 文本编辑器"
+category = "文本编辑器"
+packages = ["mousepad"]
+
+[[items]]
+id = "mpv"
+label = "mpv 视频播放器"
+description = "支持广泛格式和硬件加速的视频播放器"
+category = "视频工具"
+packages = ["mpv"]
+
+[[items]]
+id = "vlc"
+label = "VLC 视频播放器"
+description = "支持本地与网络媒体的通用播放器"
+category = "视频工具"
+packages = ["vlc", "vlc-plugins-all"]
+
+[[items]]
+id = "celluloid"
+label = "Celluloid 视频播放器"
+description = "基于 GTK 的 mpv 图形界面"
+category = "视频工具"
+packages = ["celluloid"]
+
+[[items]]
+id = "imv"
+label = "imv 图片查看器"
+description = "Wayland/X11 下的轻量图片查看器"
+category = "图片工具"
+packages = ["imv"]
+
+[[items]]
+id = "swayimg"
+label = "swayimg 图片查看器"
+description = "适合平铺桌面的 Wayland 图片查看器"
+category = "图片工具"
+packages = ["swayimg"]
+
+[[items]]
+id = "gwenview"
+label = "Gwenview 图片管理"
+description = "图片查看、旋转、裁剪与基础管理"
+category = "图片工具"
+packages = ["gwenview"]
+
+[[items]]
+id = "cmus"
+label = "cmus 音乐播放器"
+description = "轻量级终端音乐播放器"
+category = "音乐工具"
+packages = ["cmus"]
+
+[[items]]
+id = "amberol"
+label = "Amberol 音乐播放器"
+description = "简洁的本地音乐播放器"
+category = "音乐工具"
+packages = ["amberol"]
+
+[[items]]
+id = "ncmpcpp"
+label = "ncmpcpp 音乐 TUI"
+description = "MPD 的终端客户端"
+category = "音乐工具 TUI"
+packages = ["ncmpcpp", "mpd"]
+
+[[items]]
+id = "ncdu"
+label = "ncdu 磁盘分析"
+description = "终端交互式磁盘空间分析器"
+category = "系统 TUI"
+packages = ["ncdu"]
+
+[[items]]
+id = "zathura"
+label = "Zathura 文档查看器"
+description = "键盘驱动的 PDF 和文档查看器"
+category = "文档工具"
+packages = ["zathura", "zathura-pdf-mupdf"]
+
+[[items]]
+id = "wl-clipboard"
+label = "Wayland 剪贴板"
+description = "wl-copy 与 wl-paste 剪贴板命令"
+category = "桌面工具"
+packages = ["wl-clipboard"]

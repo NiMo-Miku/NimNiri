@@ -1,0 +1,14 @@
+schema_version = 1
+
+[browser]
+always_show_tab_bar = false
+background_opacity = 0.6
+color_scheme = "dark"
+compact_menus = false
+hidden_last = true
+preview_width = 304
+show_hidden = true
+show_preview = false
+single_click_location_edit = true
+terminal_command = "kitty"
+view_mode = "grid"

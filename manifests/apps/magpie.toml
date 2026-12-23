@@ -1,0 +1,9 @@
+schema = 1
+id = "magpie"
+label = "Magpie"
+description = "统一管理多个 AI 代理模型的本地工具"
+command = "magpie"
+external = "magpie"
+external_url = "https://usemagpie.ai/install.sh"
+external_size_mb = 124
+external_hint = "官方安装脚本会下载约 124 MB 的 magpie 二进制到 ~/.local/bin/magpie"

@@ -1,0 +1,10 @@
+schema = 1
+id = "vim"
+label = "Vim"
+description = "Vim 编辑器与 Wayland 剪贴板配置"
+packages = ["vim", "wl-clipboard"]
+command = "vim"
+
+[[mappings]]
+source = "config/vim/vimrc"
+target = "~/.vimrc"

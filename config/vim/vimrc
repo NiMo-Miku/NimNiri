@@ -1,0 +1,54 @@
+" ── 基础设置 ──
+" nocompatible 必须最先设置，否则会重置后续所有选项
+set nocompatible
+set number
+set mouse=a
+
+" ── 剪贴板 ──
+" 本机 vim 未编译 +clipboard，但带 +clipboard_provider，
+" 通过 wl-clipboard 把 "+y 写到 Wayland 系统剪贴板。
+
+function! ClipCopy(reg, type, lines) abort
+    let l:text = join(a:lines, "\n")
+    if a:type ==# 'v'
+        call system('wl-copy', l:text)
+    else
+        call system('wl-copy', l:text . "\n")
+    endif
+endfunction
+
+function! ClipPaste(reg) abort
+    let l:text = system('wl-paste --no-newline')
+    if v:shell_error
+        return ['', []]
+    endif
+    return [getregtype('"'), split(l:text, "\n", 1)]
+endfunction
+
+let v:clipproviders['wlclip'] = {
+    \ 'copy': {'+': function('ClipCopy'), '*': function('ClipCopy')},
+    \ 'paste': {'+': function('ClipPaste'), '*': function('ClipPaste')},
+    \ }
+set clipmethod=wlclip
+
+" 普通 y/p 也走系统剪贴板
+set clipboard=unnamedplus
+
+" ── Ctrl-C / Ctrl-V / Ctrl-S ──
+" 可视模式：Ctrl-C 复制到系统剪贴板
+vnoremap <silent> <C-c> "+y
+
+" Ctrl-V 粘贴（各模式）
+nnoremap <silent> <C-v> "+p
+inoremap <silent> <C-v> <C-r>+
+cnoremap <silent> <C-v> <C-r>+
+vnoremap <silent> <C-v> "+p
+
+" Ctrl-S 保存（各模式）
+nnoremap <silent> <C-s> :w<CR>
+inoremap <silent> <C-s> <C-o>:w<CR>
+vnoremap <silent> <C-s> <C-c>:w<CR>
+cnoremap <silent> <C-s> <C-c>:w<CR>
+
+" 注意：终端流控（ixon）会吞掉 Ctrl-S，
+" 已在 ~/.config/fish/config.fish 里用 `stty -ixon` 关闭。

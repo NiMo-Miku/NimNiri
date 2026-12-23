@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# nimniri: makepkg 的 GitHub 镜像下载代理包装
+# 用法: pac-gh-dl <url> <outfile>
+set -euo pipefail
+url=${1:?用法: pac-gh-dl <url> <outfile>}
+out=${2:?用法: pac-gh-dl <url> <outfile>}
+prefix=${PAC_GITHUB_MIRROR:-https://gh-proxy.com/}
+
+case "$url" in
+    https://github.com/*|https://raw.githubusercontent.com/*|https://objects.githubusercontent.com/*|https://gist.githubusercontent.com/*)
+        url="${prefix%/}/$url"
+        ;;
+esac
+
+exec /usr/bin/curl -qgb "" -fLC - --retry 3 --retry-delay 3 -o "$out" "$url"

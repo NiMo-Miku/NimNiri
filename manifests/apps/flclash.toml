@@ -1,0 +1,6 @@
+schema = 1
+id = "flclash"
+label = "FlClash"
+description = "基于 ClashMeta 的代理客户端"
+packages = ["flclash-bin"]
+command = "flclash"

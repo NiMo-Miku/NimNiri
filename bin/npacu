@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# nimniri: npacu — 卸载模式入口
+set -euo pipefail
+SOURCE="${BASH_SOURCE[0]}"
+while [[ -L $SOURCE ]]; do
+    LINK=$(readlink -- "$SOURCE")
+    if [[ $LINK == /* ]]; then
+        SOURCE=$LINK
+    else
+        SOURCE="$(cd -- "$(dirname -- "$SOURCE")" && pwd)/$LINK"
+    fi
+done
+BIN_DIR=$(cd -- "$(dirname -- "$SOURCE")" && pwd)
+if [[ -f "$BIN_DIR/../nimniri/__init__.py" ]]; then
+    ROOT=$(cd -- "$BIN_DIR/.." && pwd)
+elif [[ -f "$BIN_DIR/../share/nimniri/nimniri/__init__.py" ]]; then
+    ROOT=$(cd -- "$BIN_DIR/../share/nimniri" && pwd)
+else
+    echo "未找到 NimNiri 安装内容，请重新运行 install.sh。" >&2
+    exit 1
+fi
+export PYTHONPATH="$ROOT${PYTHONPATH:+:$PYTHONPATH}"
+exec python3 -P -B -m nimniri.pkg_window uninstall "$@"

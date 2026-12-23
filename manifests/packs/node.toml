@@ -1,0 +1,41 @@
+schema = 1
+id = "node"
+label = "Node.js（nvm.fish）"
+description = "启用后安装 nvm.fish，并自动执行 nvm install latest；Fish 默认版本设为 lts"
+default = false
+packages = ["fish", "fisher", "curl", "tar", "xz"]
+apps = ["fish"]
+
+[[items]]
+id = "nvm"
+label = "Fish + nvm.fish + Node.js"
+description = "安装 fish、fisher 与 nvm.fish，并自动执行 nvm install latest"
+packages = ["fish", "fisher"]
+apps = ["fish"]
+
+[[items.post_install]]
+label = "安装 nvm.fish 并下载最新版 Node.js"
+cmd = ["fish", "-c", "if not functions -q nvm; fisher install jorgebucaran/nvm.fish; end; nvm install latest"]
+capture = true
+required = true
+
+[[items.post_remove]]
+label = "清理 nvm.fish 与 Node.js 运行数据"
+cmd = ["fish", "-c", "set -e --universal nvm_default_version; command rm -rf $XDG_DATA_HOME/nvm"]
+capture = true
+required = false
+
+[[items]]
+id = "curl"
+label = "curl"
+packages = ["curl"]
+
+[[items]]
+id = "tar"
+label = "tar"
+packages = ["tar"]
+
+[[items]]
+id = "xz"
+label = "xz"
+packages = ["xz"]

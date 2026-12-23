@@ -1,0 +1,17 @@
+schema = 1
+id = "fish"
+label = "Fish Shell"
+description = "Fish 命令行与预设插件集"
+category = "shell"
+packages = ["fish"]
+command = "fish"
+
+[[mappings]]
+source = "config/fish"
+target = "~/.config/fish"
+
+[[post_install]]
+label = "设置 nvm.fish 默认版本为 lts"
+cmd = ["fish", "-c", "set --universal nvm_default_version lts"]
+capture = true
+required = false

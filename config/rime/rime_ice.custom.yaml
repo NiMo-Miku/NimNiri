@@ -1,0 +1,13 @@
+patch:
+  "engine/processors/@before 0": lua_processor@*keypad_passthrough
+  "speller/algebra/+":
+    - derive/^([zcs])h/$1/
+    - derive/^([zcs])([^h])/$1h$2/
+    - derive/^l/n/
+    - derive/^n/l/
+    - derive/ang$/an/
+    - derive/an$/ang/
+    - derive/eng$/en/
+    - derive/en$/eng/
+    - derive/in$/ing/
+    - derive/ing$/in/

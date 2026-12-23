@@ -1,0 +1,10 @@
+schema = 1
+id = "niri"
+label = "Niri"
+description = "滚动平铺 Wayland 合成器"
+packages = ["niri"]
+command = "niri"
+
+[[mappings]]
+source = "config/niri"
+target = "~/.config/niri"

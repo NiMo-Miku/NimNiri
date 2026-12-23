@@ -1,0 +1,7 @@
+schema = 1
+id = "qq-wayland-fix"
+label = "QQ Wayland 修复"
+description = "修复 Linux QQ 在 Wayland 下的剪贴板、截图与屏幕共享问题"
+aliases = ["qq"]
+packages = ["linuxqq-wayland-fix"]
+command = "linuxqq-wayland-fix"

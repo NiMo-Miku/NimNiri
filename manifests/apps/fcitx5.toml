@@ -1,0 +1,22 @@
+schema = 1
+id = "fcitx5"
+label = "Fcitx5 与雾凇拼音"
+description = "Fcitx5 输入法、雾凇拼音配置与 DMS 皮肤"
+aliases = ["fctix", "fctix5", "fcitx", "rime"]
+packages = [
+    "fcitx5",
+    "fcitx5-gtk",
+    "fcitx5-qt",
+    "fcitx5-configtool",
+    "fcitx5-rime",
+    "rime-ice-git",
+]
+command = "fcitx5"
+
+[[mappings]]
+source = "config/fcitx5"
+target = "~/.config/fcitx5"
+
+[[mappings]]
+source = "config/rime"
+target = "~/.local/share/fcitx5/rime"

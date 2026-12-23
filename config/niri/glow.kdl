@@ -1,0 +1,23 @@
+// Niri Glow Part: Default (Classic Clean, No Glow Focus Ring)
+layout {
+    focus-ring {
+        //off
+        width 4
+	//颜色在dms/color.kdl
+    }
+    border {
+	//off
+	width 4
+        active-color "#ffc87f"
+        inactive-color "#505050"
+
+        urgent-color "#9b0000"
+    }
+    shadow {
+        on
+        softness 10
+        spread 4
+        offset x=0 y=0
+        color "#00000070"
+    }
+}

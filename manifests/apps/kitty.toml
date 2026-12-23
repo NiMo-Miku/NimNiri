@@ -1,0 +1,11 @@
+schema = 1
+id = "kitty"
+label = "Kitty 终端"
+description = "Kitty 终端模拟器"
+category = "terminal"
+packages = ["kitty"]
+command = "kitty"
+
+[[mappings]]
+source = "config/kitty"
+target = "~/.config/kitty"
